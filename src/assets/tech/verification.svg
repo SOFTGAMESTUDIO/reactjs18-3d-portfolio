@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <circle cx="128" cy="128" r="102" fill="#0369A1"/>
+  <path d="M128 46l62 24v54c0 42-26 74-62 88-36-14-62-46-62-88V70l62-24z" fill="#38BDF8" stroke="#FFFFFF" stroke-width="6"/>
+  <path d="M98 124l22 22 40-44" fill="none" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="128" y="216" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="bold" fill="#FFFFFF">QA AUDIT</text>
+</svg>

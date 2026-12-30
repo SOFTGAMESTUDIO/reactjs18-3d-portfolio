@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <circle cx="128" cy="128" r="108" fill="#181C25"/>
+  <circle cx="128" cy="128" r="92" fill="#D49B4B"/>
+  <circle cx="128" cy="128" r="76" fill="#0F131C"/>
+  <text x="128" y="138" text-anchor="middle" font-family="Georgia, serif" font-size="84" font-weight="bold" fill="#F9BB68">6σ</text>
+  <text x="128" y="182" text-anchor="middle" font-family="monospace" font-size="16" font-weight="bold" fill="#D4C4B2">YELLOW BELT</text>
+</svg>

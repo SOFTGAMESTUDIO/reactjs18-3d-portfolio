@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="400" viewBox="0 0 520 400">
+  <rect width="520" height="400" fill="#F8FAFC"/>
+  <rect width="520" height="58" fill="#1E1B4B"/>
+  <circle cx="32" cy="29" r="10" fill="#915EFF"/>
+  <text x="52" y="34" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF">LeadTrack CRM Pipeline</text>
+  <rect x="380" y="16" width="114" height="26" rx="13" fill="#312E81"/>
+  <text x="437" y="34" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#C7D2FE">Livesh • Sales</text>
+
+  <!-- KPI Row -->
+  <rect x="24" y="76" width="110" height="72" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="36" y="100" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#64748B">TOTAL LEADS</text>
+  <text x="36" y="130" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" fill="#0F172A">1,420</text>
+
+  <rect x="145" y="76" width="110" height="72" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="157" y="100" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#64748B">QUALIFIED</text>
+  <text x="157" y="130" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" fill="#4F46E5">640</text>
+
+  <rect x="266" y="76" width="110" height="72" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="278" y="100" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#64748B">CLOSED WON</text>
+  <text x="278" y="130" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" fill="#059669">318</text>
+
+  <rect x="387" y="76" width="109" height="72" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="399" y="100" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#64748B">TARGET HIT</text>
+  <text x="399" y="130" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" fill="#915EFF">115%</text>
+
+  <!-- Table Card -->
+  <rect x="24" y="166" width="472" height="210" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <rect x="24" y="166" width="472" height="38" rx="14" fill="#EEF2FF"/>
+  <text x="42" y="190" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#312E81">CLIENT ACCOUNT</text>
+  <text x="220" y="190" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#312E81">STAGE</text>
+  <text x="355" y="190" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#312E81">DEAL VALUE</text>
+  <text x="445" y="190" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#312E81">STATUS</text>
+
+  <text x="42" y="232" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#1E293B">NorthStar Distributors</text>
+  <text x="220" y="232" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">Proposal Sent</text>
+  <text x="355" y="232" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#0F172A">₹ 2,40,000</text>
+  <rect x="432" y="216" width="52" height="22" rx="11" fill="#DBEAFE"/>
+  <text x="458" y="231" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#1D4ED8">Active</text>
+  <line x1="40" y1="248" x2="480" y2="248" stroke="#F1F5F9"/>
+
+  <text x="42" y="274" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#1E293B">Horizon Retail Chain</text>
+  <text x="220" y="274" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">Closed Won</text>
+  <text x="355" y="274" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#0F172A">₹ 3,85,000</text>
+  <rect x="432" y="258" width="52" height="22" rx="11" fill="#D1FAE5"/>
+  <text x="458" y="273" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#047857">Won</text>
+  <line x1="40" y1="290" x2="480" y2="290" stroke="#F1F5F9"/>
+
+  <text x="42" y="316" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#1E293B">BlueLine Supplies Co.</text>
+  <text x="220" y="316" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">Follow-Up Call</text>
+  <text x="355" y="316" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#0F172A">₹ 1,65,000</text>
+  <rect x="432" y="300" width="52" height="22" rx="11" fill="#FEF3C7"/>
+  <text x="458" y="315" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#B45309">Warm</text>
+  <line x1="40" y1="332" x2="480" y2="332" stroke="#F1F5F9"/>
+
+  <text x="42" y="356" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#1E293B">Summit Traders Ltd.</text>
+  <text x="220" y="356" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">Closed Won</text>
+  <text x="355" y="356" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#0F172A">₹ 4,10,000</text>
+  <rect x="432" y="340" width="52" height="22" rx="11" fill="#D1FAE5"/>
+  <text x="458" y="355" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#047857">Won</text>
+</svg>

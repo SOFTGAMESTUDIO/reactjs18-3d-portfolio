@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="220" viewBox="0 0 520 220">
+  <rect width="520" height="220" rx="12" fill="#0A0E17"/>
+  <rect x="28" y="28" width="108" height="26" rx="6" fill="#1C2029" stroke="#D49B4B" stroke-opacity="0.7"/>
+  <text x="82" y="45" text-anchor="middle" font-family="monospace" font-size="11" font-weight="500" fill="#F9BB68">PILLAR 03</text>
+  <path d="M120 74l46 17v36c0 28-18 50-46 61-28-11-46-33-46-61V91l46-17z" fill="#095048" stroke="#95D2C8" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M99 130l15 15 28-32" fill="none" stroke="#DFE2EF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="206" y="78" width="272" height="110" rx="10" fill="#181C25" stroke="#504538"/>
+  <circle cx="232" cy="108" r="6" fill="#95D2C8"/>
+  <rect x="250" y="103" width="182" height="10" rx="5" fill="#262A33"/>
+  <circle cx="232" cy="134" r="6" fill="#F9BB68"/>
+  <rect x="250" y="129" width="146" height="10" rx="5" fill="#262A33"/>
+  <circle cx="232" cy="160" r="6" fill="#ED8C6D"/>
+  <rect x="250" y="155" width="198" height="10" rx="5" fill="#262A33"/>
+  <rect x="372" y="28" width="118" height="26" rx="6" fill="#1C2029" stroke="#504538"/>
+  <text x="431" y="45" text-anchor="middle" font-family="monospace" font-size="11" font-weight="500" fill="#D4C4B2">6σ • DMAIC</text>
+</svg>

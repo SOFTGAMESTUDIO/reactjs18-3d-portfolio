@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="220" viewBox="0 0 520 220">
+  <rect width="520" height="220" rx="12" fill="#0A0E17"/>
+  <rect x="28" y="28" width="108" height="26" rx="6" fill="#1C2029" stroke="#95D2C8" stroke-opacity="0.65"/>
+  <text x="82" y="45" text-anchor="middle" font-family="monospace" font-size="11" font-weight="500" fill="#95D2C8">PILLAR 04</text>
+  <rect x="64" y="84" width="180" height="60" rx="12" fill="#181C25" stroke="#95D2C8" stroke-width="2"/>
+  <rect x="86" y="102" width="110" height="9" rx="4.5" fill="#DFE2EF"/>
+  <rect x="86" y="120" width="136" height="7" rx="3.5" fill="#31353F"/>
+  <rect x="276" y="114" width="180" height="60" rx="12" fill="#262A33" stroke="#F9BB68" stroke-width="2"/>
+  <rect x="298" y="132" width="124" height="9" rx="4.5" fill="#F9BB68"/>
+  <rect x="298" y="150" width="94" height="7" rx="3.5" fill="#9D8E7E"/>
+  <text x="410" y="48" text-anchor="middle" font-family="monospace" font-size="11" font-weight="500" fill="#D4C4B2">CSAT &amp; RETENTION</text>
+  <path d="M244 114c16 0 18 28 32 28" fill="none" stroke="#9D8E7E" stroke-width="2" stroke-dasharray="4 4"/>
+</svg>

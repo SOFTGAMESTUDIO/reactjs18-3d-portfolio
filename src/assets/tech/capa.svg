@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <circle cx="128" cy="128" r="104" fill="#181C25"/>
+  <path d="M128 46l62 24v52c0 38-25 66-62 80-37-14-62-42-62-80V70l62-24z" fill="#095048" stroke="#95D2C8" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M98 124l20 20 40-44" fill="none" stroke="#DFE2EF" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="128" y="216" text-anchor="middle" font-family="monospace" font-size="19" font-weight="bold" fill="#DFE2EF">CAPA</text>
+</svg>

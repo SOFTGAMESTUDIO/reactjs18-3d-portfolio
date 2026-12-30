@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="400" viewBox="0 0 520 400">
+  <rect width="520" height="400" fill="#F0FDF4"/>
+  <rect width="520" height="58" fill="#14532D"/>
+  <rect x="24" y="16" width="26" height="26" rx="6" fill="#22C55E"/>
+  <path d="M30 29h14M37 22v14" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+  <text x="62" y="34" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF">Master Inventory &amp; Data Sheet</text>
+  <rect x="372" y="16" width="124" height="26" rx="13" fill="#166534"/>
+  <text x="434" y="34" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#BBF7D0">99.8% Accuracy</text>
+
+  <!-- Summary Cards -->
+  <rect x="24" y="76" width="148" height="66" rx="12" fill="#FFFFFF" stroke="#BBF7D0"/>
+  <text x="38" y="98" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#475569">ENTRIES LOGGED</text>
+  <text x="38" y="126" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" fill="#14532D">12,450+</text>
+
+  <rect x="186" y="76" width="148" height="66" rx="12" fill="#FFFFFF" stroke="#BBF7D0"/>
+  <text x="200" y="98" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#475569">SKUS VERIFIED</text>
+  <text x="200" y="126" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" fill="#047857">2,580</text>
+
+  <rect x="348" y="76" width="148" height="66" rx="12" fill="#FFFFFF" stroke="#BBF7D0"/>
+  <text x="362" y="98" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#475569">DUPLICATES FOUND</text>
+  <text x="362" y="126" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" fill="#0F172A">0 Errors</text>
+
+  <!-- Spreadsheet Grid -->
+  <rect x="24" y="160" width="472" height="216" rx="12" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <rect x="24" y="160" width="472" height="36" rx="12" fill="#DCFCE7"/>
+  <text x="40" y="183" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#14532D">SKU CODE</text>
+  <text x="142" y="183" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#14532D">ITEM DESCRIPTION</text>
+  <text x="328" y="183" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#14532D">QTY</text>
+  <text x="398" y="183" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#14532D">AUDIT</text>
+
+  <line x1="126" y1="160" x2="126" y2="376" stroke="#E2E8F0"/>
+  <line x1="312" y1="160" x2="312" y2="376" stroke="#E2E8F0"/>
+  <line x1="382" y1="160" x2="382" y2="376" stroke="#E2E8F0"/>
+
+  <text x="40" y="222" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#334155">SKU-1042</text>
+  <text x="142" y="222" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1E293B">Barcode Scanner Pro</text>
+  <text x="328" y="222" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#0F172A">145</text>
+  <rect x="396" y="207" width="76" height="22" rx="11" fill="#DCFCE7"/>
+  <text x="434" y="222" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#15803D">Verified</text>
+  <line x1="24" y1="238" x2="496" y2="238" stroke="#E2E8F0"/>
+
+  <text x="40" y="266" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#334155">SKU-1089</text>
+  <text x="142" y="266" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1E293B">Thermal Label Roll A4</text>
+  <text x="328" y="266" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#0F172A">820</text>
+  <rect x="396" y="251" width="76" height="22" rx="11" fill="#DCFCE7"/>
+  <text x="434" y="266" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#15803D">Verified</text>
+  <line x1="24" y1="282" x2="496" y2="282" stroke="#E2E8F0"/>
+
+  <text x="40" y="310" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#334155">SKU-1124</text>
+  <text x="142" y="310" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1E293B">POS Billing Terminal</text>
+  <text x="328" y="310" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#0F172A">64</text>
+  <rect x="396" y="295" width="76" height="22" rx="11" fill="#DCFCE7"/>
+  <text x="434" y="310" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#15803D">Verified</text>
+  <line x1="24" y1="326" x2="496" y2="326" stroke="#E2E8F0"/>
+
+  <text x="40" y="354" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#334155">SKU-1178</text>
+  <text x="142" y="354" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1E293B">Office Ledger Binder</text>
+  <text x="328" y="354" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#0F172A">410</text>
+  <rect x="396" y="339" width="76" height="22" rx="11" fill="#DCFCE7"/>
+  <text x="434" y="354" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#15803D">Verified</text>
+</svg>
